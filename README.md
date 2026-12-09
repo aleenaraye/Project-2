@@ -11,7 +11,7 @@ Project comparison of (1) classical Dijkstra with Python `heapq` and (2) an educ
 - `benchmark.py`: repeatable timings, validates equal distances and creates plots.
 - `benchmark_results.csv`: benchmark medians generated during the run.
 - `figures/`: runtime and ratio plot.
-- `Project_2_Report.pdf`: draft report with experiment results (edit author statement before submission).
+- `Project_2_Report_revised.pdf`: draft report with experiment results (edit author statement before submission).
 - `Final_Project_Poster.pdf`: draft poster for December 11 (confirm poster size with instructor).
 
 ## Install and run
